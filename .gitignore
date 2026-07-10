@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and large files (DO NOT UPLOAD TO GITHUB)
+data/
+*.zip
+
+# PyTorch checkpoints and large models
+outputs/checkpoints/
+*.pt
+*.pth
+
+# Virtual environments
+venv/
+env/
+.env
+
+# MacOS hidden files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
